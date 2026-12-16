@@ -5,12 +5,12 @@ This repository contains **only the binaries** — no source code.
 
 ## Latest release
 
-**v1.2.1** → [Releases](../../releases/tag/v1.2.1) — GFM tables now render in the preview (with column alignment).
+**v1.3.0** → [Releases](../../releases/tag/v1.3.0) — the preview ignores a code fence that wraps the whole document (display only; the source file is never modified).
 
 ## Linux (.deb — recommended)
 
 ```bash
-sudo apt install ./markdown-viewer-opensource_1.2.1_amd64.deb
+sudo apt install ./markdown-viewer-opensource_1.3.0_amd64.deb
 ```
 
 Installs like a normal desktop application:
