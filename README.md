@@ -5,12 +5,12 @@ This repository contains **only the binaries** — no source code.
 
 ## Latest release
 
-**v1.3.0** → [Releases](../../releases/tag/v1.3.0) — the preview ignores a code fence that wraps the whole document (display only; the source file is never modified).
+**v2.0.0** → [Releases](../../releases/tag/v2.0.0) — split view with live preview while you type, Markdown editing shortcuts (Ctrl+B/I/K, list continuation), find & replace, drag & drop to open, font-size and reading-width controls, and a "Check document" validator (markdown structure + code-block balance).
 
 ## Linux (.deb — recommended)
 
 ```bash
-sudo apt install ./markdown-viewer-opensource_1.3.0_amd64.deb
+sudo apt install ./markdown-viewer-opensource_2.0.0_amd64.deb
 ```
 
 Installs like a normal desktop application:
